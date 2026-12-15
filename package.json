@@ -1,0 +1,17 @@
+{
+  "name": "mew-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MEW AI chat website and secure API backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  }
+}
